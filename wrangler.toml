@@ -1,0 +1,9 @@
+# Cloudflare Pages configuration for ToolKit.
+# This site is fully client-side: no Workers bindings, no KV, no D1, no R2,
+# no environment variables and no database are needed.
+# The @cloudflare/next-on-pages adapter builds the Next.js app into
+# .vercel/output/static (see the "pages:build" script in package.json).
+name = "all-in-one-tools-platform"
+compatibility_date = "2026-11-29"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = ".vercel/output/static"
